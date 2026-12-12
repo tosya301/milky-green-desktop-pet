@@ -1,0 +1,48 @@
+{
+  "version": "0.1.5",
+  "date": "2026-12-12",
+  "appId": "com.milkygreen.pet",
+  "electronVersion": "44.4.3",
+  "artifacts": [
+    {
+      "name": "MilkyGreenPet-0.1.5-macos-arm64.zip",
+      "platform": "macOS 13+",
+      "arch": "arm64",
+      "bytes": 309645793,
+      "sha256": "ccb8dff8b73b91410c67b04e65ae48b0e1dd36986dba99f6c2f96da8724364d4"
+    },
+    {
+      "name": "MilkyGreenPet-0.1.5-windows-x64-portable.exe",
+      "platform": "Windows 10 / 11",
+      "arch": "x64",
+      "bytes": 235827231,
+      "sha256": "e511f3574364deca4dc77b61fa70319295c72b8f9b6c30227bc662f49b3d358f"
+    },
+    {
+      "name": "MilkyGreenPet-0.1.5-windows-x64.zip",
+      "platform": "Windows 10 / 11",
+      "arch": "x64",
+      "bytes": 333646580,
+      "sha256": "36eee5755f5d123f47e51087287b2f049ecb423c0122e8ccbd6bf28ba1ba4dc9"
+    }
+  ],
+  "macos": {
+    "asarSHA256": "aeda0accf3371547cd5cdc76e5759a3f84585fe2b9059ccc37398cb486c3be17",
+    "minimumSystemVersion": "13.0",
+    "signing": "本机证书签名，未经 Apple 公证"
+  },
+  "windows": {
+    "asarSHA256": "69b0ceef35f797e0240bede485b4a1774a800592a9aa89f62b4080708898875f",
+    "electronArchiveSHA256": "790a355b684d5c7cc8dc3cdd8c4cca7c4b2d054685427c7554a956879a82e70b",
+    "electronBuilder": "26.15.3",
+    "nsisToolset": "1.2.1",
+    "signing": "未签名"
+  },
+  "verification": {
+    "macosRuntimeRegression": true,
+    "windowsPackageChecks": true,
+    "windowsRuntime": false,
+    "commonPayloadFiles": 5000,
+    "nodeTestsPassed": 153
+  }
+}

@@ -2,23 +2,24 @@
 
 离线的桌面宠物：四个可换的角色、表情和互动，加一个会到点提醒的番茄钟。不需要账号、网络、AI 或在线语音服务。
 
-当前版本 **0.1.4** · [下载与更新说明](https://github.com/tosya301/milky-green-desktop-pet/releases/tag/v0.1.4) · [发行包核验](docs/v0.1.4/发行包核验.md)
+当前版本 **0.1.5** · [下载与更新说明](https://github.com/tosya301/milky-green-desktop-pet/releases/tag/v0.1.5) · [发行包核验](docs/v0.1.5/发行包核验.md)
 
 ## 这一版的变化
 
-- **捏脸**　常服半身和全身都能捏。按住任意一侧脸颊拖动，松手后脸颊会弹回原位。要移动桌宠，从脸颊以外的位置拖动即可。
-- **新表情**　右键打开「表情与设置」，常服半身和全身都能选「坚毅的眼神」。半身还可选「疑惑」，带着这个表情切到全身时会回到自然。
-- **动作更流畅**　常服两种视图和三套奶小绿统一使用网格动画。跟随鼠标和点击回弹时目标为 60 帧，静置时降到 30 帧，隐藏后暂停绘制。实际帧率取决于显示器和系统负载。
+- **眨眼更连贯**　三款奶小绿在自动眨眼时收到单眨指令，会从当前开度接上动作。眨眼期间以每秒 60 帧为目标，静置时恢复到 30 帧。普通眼和笑眼在全睁时切换。
+- **眼部细节**　原版奶小绿修整了左眼上方的刘海边缘，保留闭眼睫毛的形状。女仆换上了原版奶小绿的双瞳和高光，依然可以戴眼镜。
+- **常服摆动**　半身和全身的发束、金链和缎带都会跟随转头轻摆，停下来后自然回落。
+- **捏脸与表情**　两种常服视图都能捏左右脸颊，松手后会弹回。要移动桌宠，可以从脸颊以外的位置拖动。两种视图都支持「坚毅的眼神」，半身还可选「疑惑」。
 
 ## 下载
 
 | 平台 | 文件 | 大小 |
 | --- | --- | --- |
-| Apple Silicon Mac，macOS 13+ | [Mac arm64 App ZIP](https://github.com/tosya301/milky-green-desktop-pet/releases/download/v0.1.4/MilkyGreenPet-0.1.4-macos-arm64.zip) | 292.9 MiB |
-| Windows 10 / 11 x64 | [Windows x64 便携 EXE](https://github.com/tosya301/milky-green-desktop-pet/releases/download/v0.1.4/MilkyGreenPet-0.1.4-windows-x64-portable.exe) | 227.5 MiB |
-| Windows x64，完整运行目录 | [Windows x64 目录 ZIP](https://github.com/tosya301/milky-green-desktop-pet/releases/download/v0.1.4/MilkyGreenPet-0.1.4-windows-x64.zip) | 316.2 MiB |
+| Apple Silicon Mac，macOS 13+ | [Mac arm64 App ZIP](https://github.com/tosya301/milky-green-desktop-pet/releases/download/v0.1.5/MilkyGreenPet-0.1.5-macos-arm64.zip) | 295.3 MiB |
+| Windows 10 / 11 x64 | [Windows x64 便携 EXE](https://github.com/tosya301/milky-green-desktop-pet/releases/download/v0.1.5/MilkyGreenPet-0.1.5-windows-x64-portable.exe) | 224.9 MiB |
+| Windows x64，完整运行目录 | [Windows x64 目录 ZIP](https://github.com/tosya301/milky-green-desktop-pet/releases/download/v0.1.5/MilkyGreenPet-0.1.5-windows-x64.zip) | 318.2 MiB |
 
-[SHA-256 校验清单](https://github.com/tosya301/milky-green-desktop-pet/releases/download/v0.1.4/SHA256SUMS.txt) · [发行清单](docs/v0.1.4/release-manifest.json)
+[SHA-256 校验清单](https://github.com/tosya301/milky-green-desktop-pet/releases/download/v0.1.5/SHA256SUMS.txt) · [发行清单](docs/v0.1.5/release-manifest.json)
 
 每个平台选一个包。Windows 的便携 EXE 和目录 ZIP 内容相同，二选一即可。当前不提供 Intel Mac 或 Windows ARM64 包。
 
@@ -54,12 +55,12 @@
 
 ## 测试范围与已知限制
 
-- Mac 版在 Apple Silicon 上验证了五种视图、跟随与回弹、角色切换、番茄钟语音和口型。最终优化后又复测了常服半身、全身和左右捏脸。
+- 在 Apple Silicon Mac 上验证了五种视图、常服两侧捏脸、三款奶小绿的眨眼和笑眼、女仆眼镜，以及多角色同时显示与合并。
 - Windows 版已核对程序架构、应用文件和两种包的解压结果。**尚未在 Windows 真机上运行验收**。
 - 常服半身若无法初始化 WebGL 2，会使用旧版 SVG。此时无法捏脸，新表情会显示为自然。
 - Mac 未经 Apple 公证，Windows 未签名。
 
-详见[本版发行包核验](docs/v0.1.4/发行包核验.md)。历史记录见 [0.1.3](docs/v0.1.3/发行包核验.md)、[0.1.1](docs/v0.1.1/发行包核验.md)、[0.1.0](docs/v0.1.0/发行包核验.md)。反馈问题时请写明系统版本、使用的包和复现步骤，请勿上传个人文件。
+详见[本版发行包核验](docs/v0.1.5/发行包核验.md)。历史记录见 [0.1.3](docs/v0.1.3/发行包核验.md)、[0.1.1](docs/v0.1.1/发行包核验.md)、[0.1.0](docs/v0.1.0/发行包核验.md)。反馈问题时请写明系统版本、使用的包和复现步骤，请勿上传个人文件。
 
 ## 项目与素材
 
